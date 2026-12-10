@@ -1,0 +1,224 @@
+{
+  "version": "1.0",
+  "lastReviewed": "2026-12-10",
+  "resources": [
+    {
+      "id": "openstax-ap2e",
+      "title": "Anatomy and Physiology 2e",
+      "publisher": "OpenStax, Rice University",
+      "type": "Open textbook",
+      "scope": "Anatomy, physiology, organ systems, homeostasis and foundational mechanisms",
+      "license": "CC BY-NC-SA 4.0 (verify individual figures/third-party elements)",
+      "reuse": "Reuse/adaptation permitted for non-commercial purposes with attribution; derivative material must use the same license. OpenStax states this book may not be ingested into LLMs or generative-AI offerings without prior written permission; MedSim links to the book and does not ingest its text.",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/preface",
+      "applies": "Foundational anatomy and physiology across all specialties",
+      "status": "Openly licensed; attribution required"
+    },
+    {
+      "id": "openstax-microbiology",
+      "title": "Microbiology",
+      "publisher": "OpenStax, Rice University",
+      "type": "Open textbook",
+      "scope": "Microbial biology, host-pathogen relationships, infection and immunity foundations",
+      "license": "CC BY-NC-SA 4.0 (verify individual figures/third-party elements)",
+      "reuse": "Reuse/adaptation permitted for non-commercial purposes with attribution; derivative material must use the same license. OpenStax states this book may not be ingested into LLMs or generative-AI offerings without prior written permission; MedSim links to the book and does not ingest its text.",
+      "url": "https://openstax.org/books/microbiology/pages/preface",
+      "applies": "Infectious disease, respiratory, pediatrics, surgery and infection prevention",
+      "status": "Openly licensed; attribution required"
+    },
+    {
+      "id": "medical-terminology",
+      "title": "Medical Terminology 2e",
+      "publisher": "Chippewa Valley Technical College / Open RN (NCBI Bookshelf edition)",
+      "type": "Open textbook",
+      "scope": "Medical word roots, prefixes, suffixes and clinical terminology",
+      "license": "CC BY 4.0 for the identified adapted OER content; check book notices and individual elements",
+      "reuse": "Attribute the original contributors and identify adaptations; verify notices on the book itself.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607454/",
+      "applies": "All specialties; especially documentation and communication",
+      "status": "Openly licensed adapted content; verify item-level notices"
+    },
+    {
+      "id": "statpearls-bookshelf",
+      "title": "StatPearls (NCBI Bookshelf chapters)",
+      "publisher": "StatPearls Publishing / NCBI Bookshelf",
+      "type": "Clinical reference collection",
+      "scope": "Topic reviews, clinical presentation, evaluation and management summaries",
+      "license": "Chapter-specific; many entries are CC BY 4.0, but do not assume every chapter has the same license",
+      "reuse": "Use chapter-specific license and attribution; otherwise link out and do not reproduce text or figures.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "applies": "Topic-specific background for all specialties",
+      "status": "Check each chapter license individually"
+    },
+    {
+      "id": "who-guidelines",
+      "title": "WHO Guidelines",
+      "publisher": "World Health Organization",
+      "type": "Evidence-based guideline portal",
+      "scope": "Global clinical and public-health recommendations developed through WHO guideline processes",
+      "license": "WHO copyright / publication-specific terms; not automatically open for republication",
+      "reuse": "Link to the official guideline; request permission before reproducing substantial text, tables or figures.",
+      "url": "https://www.who.int/publications/who-guidelines",
+      "applies": "Global health, infectious disease, maternal-child health, NCDs and public health",
+      "status": "Authoritative source; link-first reuse"
+    },
+    {
+      "id": "singapore-ace",
+      "title": "ACE Clinical Guidelines",
+      "publisher": "Agency for Care Effectiveness, Singapore Ministry of Health",
+      "type": "National clinical guideline portal",
+      "scope": "Evidence-informed recommendations contextualized to Singapore healthcare",
+      "license": "Check each guideline's copyright and reuse notice",
+      "reuse": "Link to official guideline and check its individual terms before copying or adapting.",
+      "url": "https://hpp.moh.gov.sg/guidelines/clinical-practice-guidelines/",
+      "applies": "Clinical practice where Singapore guidance is relevant",
+      "status": "Authoritative source; link-first reuse"
+    },
+    {
+      "id": "nice-guidelines",
+      "title": "NICE Guidance",
+      "publisher": "National Institute for Health and Care Excellence (UK)",
+      "type": "National clinical guideline portal",
+      "scope": "Evidence-based guidance, technology appraisals and quality standards",
+      "license": "NICE copyright and reuse terms vary by content; check each publication",
+      "reuse": "Link to official guidance; obtain permission or comply with the specific reuse license before reproducing content.",
+      "url": "https://www.nice.org.uk/guidance",
+      "applies": "Diagnosis, treatment, prevention and care pathways where UK guidance is relevant",
+      "status": "Authoritative source; link-first reuse"
+    },
+    {
+      "id": "pubmed",
+      "title": "PubMed Clinical Literature Search",
+      "publisher": "U.S. National Library of Medicine",
+      "type": "Bibliographic database",
+      "scope": "Search peer-reviewed biomedical literature; inspect article type, date, methods and full-text license",
+      "license": "Records are metadata; full-text article rights remain with individual publishers/authors",
+      "reuse": "Use for discovery and citation. Only reuse full text, figures or tables when the article license permits.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "applies": "Current evidence and specialty-specific literature",
+      "status": "Search portal; article-level rights apply"
+    }
+  ],
+  "modules": [
+    {
+      "id": "clinical-reasoning",
+      "title": "Clinical reasoning & problem representation",
+      "level": "Core clinical method",
+      "summary": "Convert the patient's story into a concise problem representation, identify time-critical threats, build a prioritized differential, and select tests only when results could change decisions.",
+      "steps": [
+        "Stabilize first: assess airway, breathing, circulation, disability and exposure when clinically indicated.",
+        "Define the problem: age/context, time course, key symptoms, relevant risk factors and objective findings.",
+        "Generate a prioritized differential: common, dangerous and treatable diagnoses; avoid premature closure.",
+        "Estimate pre-test probability before ordering tests; interpret results in the clinical context.",
+        "Reassess when new information arrives and document uncertainty, safety-netting and escalation."
+      ],
+      "sourceIds": [
+        "openstax-ap2e",
+        "who-guidelines",
+        "singapore-ace",
+        "nice-guidelines",
+        "pubmed"
+      ],
+      "note": "Original MedSim teaching framework; not a copied textbook chapter or a substitute for a specialty guideline."
+    },
+    {
+      "id": "history-taking",
+      "title": "Structured history taking",
+      "level": "Core clinical method",
+      "summary": "A patient-centered history establishes the timeline, symptom characteristics, associated features, risk factors, previous conditions, medication exposure and the patient's concerns.",
+      "steps": [
+        "Introduce yourself, confirm identity, obtain consent and ask an open question.",
+        "Clarify the presenting symptom: onset, location, duration, character, aggravating/relieving factors, radiation, timing and severity.",
+        "Ask associated symptoms and relevant red flags; tailor questions to the presenting problem.",
+        "Review past medical/surgical history, medications, allergies, family history and social context.",
+        "Summarize back to the patient, check accuracy and invite additional concerns."
+      ],
+      "sourceIds": [
+        "medical-terminology",
+        "statpearls-bookshelf",
+        "pubmed"
+      ],
+      "note": "Original educational synthesis. Adapt the history to the clinical setting, age, communication needs and local protocols."
+    },
+    {
+      "id": "physical-exam",
+      "title": "Focused physical examination",
+      "level": "Core clinical method",
+      "summary": "A focused examination follows the history and clinical question. It should be systematic, respectful, consent-based and documented with relevant positive and negative findings.",
+      "steps": [
+        "Explain the examination, obtain consent, provide privacy and use appropriate infection-prevention precautions.",
+        "Assess general appearance and vital signs; repeat abnormal measurements when appropriate.",
+        "Perform a focused examination of the relevant system, while checking for signs of instability or complications.",
+        "Compare sides when relevant and use validated examination techniques under supervision.",
+        "Document findings precisely; distinguish observed findings from patient-reported symptoms."
+      ],
+      "sourceIds": [
+        "openstax-ap2e",
+        "statpearls-bookshelf",
+        "pubmed"
+      ],
+      "note": "Original educational framework. Procedure-specific skills require supervised training and local policy."
+    },
+    {
+      "id": "investigations",
+      "title": "Investigations & diagnostic test interpretation",
+      "level": "Core clinical method",
+      "summary": "Choose investigations based on the clinical question, pre-test probability, potential harms, timing and whether the result will change management.",
+      "steps": [
+        "State the question the test is intended to answer.",
+        "Consider pre-test probability, sensitivity, specificity and the consequences of false-positive and false-negative results.",
+        "Check specimen quality, timing, units, reference intervals and patient-specific context.",
+        "Interpret imaging with the formal report and clinical context; do not diagnose from an unvalidated teaching placeholder.",
+        "Escalate critical results promptly and document follow-up responsibility."
+      ],
+      "sourceIds": [
+        "statpearls-bookshelf",
+        "who-guidelines",
+        "singapore-ace",
+        "nice-guidelines",
+        "pubmed"
+      ],
+      "note": "Test characteristics and thresholds are disease-, population- and assay-specific. Use the current local laboratory and imaging standards."
+    },
+    {
+      "id": "ebm",
+      "title": "Evidence-based medicine & guideline appraisal",
+      "level": "Advanced clinical method",
+      "summary": "EBM integrates the best available research, clinical expertise and patient values. Guidelines support decisions but must be checked for scope, currency, certainty and local applicability.",
+      "steps": [
+        "Frame a focused PICO question: patient/problem, intervention, comparator and outcome.",
+        "Search current systematic reviews, guidelines and primary studies using a reproducible strategy.",
+        "Check publication date, population, study design, risk of bias and conflicts of interest.",
+        "Assess certainty, absolute benefits/harms and applicability to the patient and care setting.",
+        "Use shared decision-making and record why a recommendation does or does not apply."
+      ],
+      "sourceIds": [
+        "who-guidelines",
+        "singapore-ace",
+        "nice-guidelines",
+        "pubmed"
+      ],
+      "note": "The source portals link to guidance; the app does not reproduce copyrighted guideline text."
+    },
+    {
+      "id": "medication-safety",
+      "title": "Medication reconciliation & prescribing safety",
+      "level": "Core safety",
+      "summary": "Medication review checks what the patient actually takes, why they take it, how they take it and whether the regimen remains safe in the current clinical context.",
+      "steps": [
+        "Reconcile prescribed, over-the-counter, traditional, complementary and recently stopped medicines.",
+        "Confirm dose, route, frequency, adherence, indication and last dose when relevant.",
+        "Check allergies and the nature/severity of prior reactions; distinguish allergy from intolerance.",
+        "Review interactions, contraindications, renal/hepatic considerations, monitoring and duplication using an approved formulary.",
+        "Communicate changes clearly and arrange monitoring and follow-up."
+      ],
+      "sourceIds": [
+        "statpearls-bookshelf",
+        "who-guidelines",
+        "singapore-ace",
+        "nice-guidelines"
+      ],
+      "note": "No patient-specific prescriptions or dosing are generated by this module. Verify all prescribing against current local formularies and supervision."
+    }
+  ]
+}
