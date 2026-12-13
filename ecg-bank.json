@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ECG-001",
+    "pattern": "Sinus rhythm",
+    "level": "Beginner",
+    "case": "Teaching variation 1: P wave before every QRS, regular rhythm, consistent PR interval. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Sinus rhythm is supported when each sinus P wave precedes a QRS with a consistent relationship.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-002",
+    "pattern": "Atrial fibrillation",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Irregularly irregular R-R intervals and no consistent discrete P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Atrial fibrillation is suggested by an irregularly irregular ventricular response and absent organized P waves.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-003",
+    "pattern": "Atrial flutter",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Organized atrial activity with repetitive flutter waves; ventricular conduction may vary. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Look for organized flutter activity and assess the atrioventricular conduction ratio.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-004",
+    "pattern": "Supraventricular tachycardia",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Regular narrow-complex tachycardia; P waves may be hidden. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess stability first; a regular narrow-complex tachycardia has a differential that includes AVNRT and AVRT.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-005",
+    "pattern": "Ventricular tachycardia",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Broad-complex tachycardia, often regular. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A broad-complex tachycardia should be treated as potentially ventricular in an appropriate clinical context until expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-006",
+    "pattern": "Ventricular fibrillation",
+    "level": "Beginner",
+    "case": "Teaching variation 1: Chaotic waveform without organized QRS complexes. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "This is a cardiac-arrest rhythm requiring immediate emergency response according to local resuscitation protocol.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-007",
+    "pattern": "First-degree AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: PR interval prolonged but every P wave conducts. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "First-degree AV block means PR prolongation with 1:1 AV conduction.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-008",
+    "pattern": "Mobitz I AV block",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Progressive PR prolongation before a non-conducted P wave. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Wenckebach pattern is progressive PR lengthening followed by a dropped QRS.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-009",
+    "pattern": "Mobitz II AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Intermittent non-conducted P waves without progressive PR lengthening. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Mobitz II is suggested by dropped QRS complexes without preceding progressive PR prolongation.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-010",
+    "pattern": "Complete heart block",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Atrial and ventricular rhythms are independent. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "AV dissociation with no consistent PR relationship supports complete AV block.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-011",
+    "pattern": "Right bundle branch block",
+    "level": "Beginner",
+    "case": "Teaching variation 1: Broad QRS with right-precordial terminal conduction pattern. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess QRS duration and morphology in V1 and lateral leads; compare with prior ECG.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-012",
+    "pattern": "Left bundle branch block",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Broad QRS with characteristic lateral-lead morphology. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "LBBB changes ventricular depolarization and complicates ischemia interpretation; use clinical context and expert pathways.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-013",
+    "pattern": "ST elevation pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 1: ST-segment elevation in anatomically related leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Confirm lead distribution, symptoms, reciprocal changes and urgent local STEMI pathway criteria.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-014",
+    "pattern": "ST depression pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Horizontal or downsloping ST depression in relevant leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ST depression can reflect ischemia or other causes; interpret with symptoms, serial ECGs and biomarkers.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-015",
+    "pattern": "Hyperkalemia pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Peaked T waves may occur; severe cases can widen QRS and alter P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG changes can occur in hyperkalemia but a normal ECG does not exclude it; correlate urgently with potassium and context.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-016",
+    "pattern": "Hypokalemia pattern",
+    "level": "Beginner",
+    "case": "Teaching variation 1: T-wave flattening, ST depression and possible U waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Consider potassium depletion when compatible ECG changes occur; confirm with laboratory testing.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-017",
+    "pattern": "Long QT pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: QT interval appears prolonged after rate correction. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Check QT measurement, correction method, medicines, electrolytes and clinical risk with expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-018",
+    "pattern": "Pericarditis pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Widespread concave ST elevation and PR-segment changes may be seen. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Diffuse changes can suggest pericarditis; distinguish from ischemia using clinical features and specialist review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-019",
+    "pattern": "Pulmonary embolism-associated pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 1: Sinus tachycardia is common; other right-heart strain patterns may occur. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG findings are nonspecific and cannot confirm or exclude pulmonary embolism.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-020",
+    "pattern": "Brugada-pattern teaching case",
+    "level": "Advanced",
+    "case": "Teaching variation 1: Characteristic ST-segment morphology in right precordial leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A suspected Brugada pattern needs clinical context, correct lead placement and specialist assessment.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-021",
+    "pattern": "Sinus rhythm",
+    "level": "Beginner",
+    "case": "Teaching variation 2: P wave before every QRS, regular rhythm, consistent PR interval. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Sinus rhythm is supported when each sinus P wave precedes a QRS with a consistent relationship.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-022",
+    "pattern": "Atrial fibrillation",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Irregularly irregular R-R intervals and no consistent discrete P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Atrial fibrillation is suggested by an irregularly irregular ventricular response and absent organized P waves.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-023",
+    "pattern": "Atrial flutter",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Organized atrial activity with repetitive flutter waves; ventricular conduction may vary. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Look for organized flutter activity and assess the atrioventricular conduction ratio.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-024",
+    "pattern": "Supraventricular tachycardia",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Regular narrow-complex tachycardia; P waves may be hidden. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess stability first; a regular narrow-complex tachycardia has a differential that includes AVNRT and AVRT.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-025",
+    "pattern": "Ventricular tachycardia",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Broad-complex tachycardia, often regular. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A broad-complex tachycardia should be treated as potentially ventricular in an appropriate clinical context until expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-026",
+    "pattern": "Ventricular fibrillation",
+    "level": "Beginner",
+    "case": "Teaching variation 2: Chaotic waveform without organized QRS complexes. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "This is a cardiac-arrest rhythm requiring immediate emergency response according to local resuscitation protocol.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-027",
+    "pattern": "First-degree AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: PR interval prolonged but every P wave conducts. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "First-degree AV block means PR prolongation with 1:1 AV conduction.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-028",
+    "pattern": "Mobitz I AV block",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Progressive PR prolongation before a non-conducted P wave. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Wenckebach pattern is progressive PR lengthening followed by a dropped QRS.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-029",
+    "pattern": "Mobitz II AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Intermittent non-conducted P waves without progressive PR lengthening. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Mobitz II is suggested by dropped QRS complexes without preceding progressive PR prolongation.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-030",
+    "pattern": "Complete heart block",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Atrial and ventricular rhythms are independent. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "AV dissociation with no consistent PR relationship supports complete AV block.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-031",
+    "pattern": "Right bundle branch block",
+    "level": "Beginner",
+    "case": "Teaching variation 2: Broad QRS with right-precordial terminal conduction pattern. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess QRS duration and morphology in V1 and lateral leads; compare with prior ECG.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-032",
+    "pattern": "Left bundle branch block",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Broad QRS with characteristic lateral-lead morphology. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "LBBB changes ventricular depolarization and complicates ischemia interpretation; use clinical context and expert pathways.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-033",
+    "pattern": "ST elevation pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 2: ST-segment elevation in anatomically related leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Confirm lead distribution, symptoms, reciprocal changes and urgent local STEMI pathway criteria.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-034",
+    "pattern": "ST depression pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Horizontal or downsloping ST depression in relevant leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ST depression can reflect ischemia or other causes; interpret with symptoms, serial ECGs and biomarkers.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-035",
+    "pattern": "Hyperkalemia pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Peaked T waves may occur; severe cases can widen QRS and alter P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG changes can occur in hyperkalemia but a normal ECG does not exclude it; correlate urgently with potassium and context.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-036",
+    "pattern": "Hypokalemia pattern",
+    "level": "Beginner",
+    "case": "Teaching variation 2: T-wave flattening, ST depression and possible U waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Consider potassium depletion when compatible ECG changes occur; confirm with laboratory testing.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-037",
+    "pattern": "Long QT pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: QT interval appears prolonged after rate correction. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Check QT measurement, correction method, medicines, electrolytes and clinical risk with expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-038",
+    "pattern": "Pericarditis pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Widespread concave ST elevation and PR-segment changes may be seen. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Diffuse changes can suggest pericarditis; distinguish from ischemia using clinical features and specialist review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-039",
+    "pattern": "Pulmonary embolism-associated pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 2: Sinus tachycardia is common; other right-heart strain patterns may occur. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG findings are nonspecific and cannot confirm or exclude pulmonary embolism.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-040",
+    "pattern": "Brugada-pattern teaching case",
+    "level": "Advanced",
+    "case": "Teaching variation 2: Characteristic ST-segment morphology in right precordial leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A suspected Brugada pattern needs clinical context, correct lead placement and specialist assessment.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-041",
+    "pattern": "Sinus rhythm",
+    "level": "Beginner",
+    "case": "Teaching variation 3: P wave before every QRS, regular rhythm, consistent PR interval. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Sinus rhythm is supported when each sinus P wave precedes a QRS with a consistent relationship.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-042",
+    "pattern": "Atrial fibrillation",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Irregularly irregular R-R intervals and no consistent discrete P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Atrial fibrillation is suggested by an irregularly irregular ventricular response and absent organized P waves.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-043",
+    "pattern": "Atrial flutter",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Organized atrial activity with repetitive flutter waves; ventricular conduction may vary. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Look for organized flutter activity and assess the atrioventricular conduction ratio.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-044",
+    "pattern": "Supraventricular tachycardia",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Regular narrow-complex tachycardia; P waves may be hidden. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess stability first; a regular narrow-complex tachycardia has a differential that includes AVNRT and AVRT.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-045",
+    "pattern": "Ventricular tachycardia",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Broad-complex tachycardia, often regular. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A broad-complex tachycardia should be treated as potentially ventricular in an appropriate clinical context until expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-046",
+    "pattern": "Ventricular fibrillation",
+    "level": "Beginner",
+    "case": "Teaching variation 3: Chaotic waveform without organized QRS complexes. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "This is a cardiac-arrest rhythm requiring immediate emergency response according to local resuscitation protocol.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-047",
+    "pattern": "First-degree AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: PR interval prolonged but every P wave conducts. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "First-degree AV block means PR prolongation with 1:1 AV conduction.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-048",
+    "pattern": "Mobitz I AV block",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Progressive PR prolongation before a non-conducted P wave. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Wenckebach pattern is progressive PR lengthening followed by a dropped QRS.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-049",
+    "pattern": "Mobitz II AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Intermittent non-conducted P waves without progressive PR lengthening. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Mobitz II is suggested by dropped QRS complexes without preceding progressive PR prolongation.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-050",
+    "pattern": "Complete heart block",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Atrial and ventricular rhythms are independent. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "AV dissociation with no consistent PR relationship supports complete AV block.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-051",
+    "pattern": "Right bundle branch block",
+    "level": "Beginner",
+    "case": "Teaching variation 3: Broad QRS with right-precordial terminal conduction pattern. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess QRS duration and morphology in V1 and lateral leads; compare with prior ECG.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-052",
+    "pattern": "Left bundle branch block",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Broad QRS with characteristic lateral-lead morphology. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "LBBB changes ventricular depolarization and complicates ischemia interpretation; use clinical context and expert pathways.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-053",
+    "pattern": "ST elevation pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 3: ST-segment elevation in anatomically related leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Confirm lead distribution, symptoms, reciprocal changes and urgent local STEMI pathway criteria.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-054",
+    "pattern": "ST depression pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Horizontal or downsloping ST depression in relevant leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ST depression can reflect ischemia or other causes; interpret with symptoms, serial ECGs and biomarkers.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-055",
+    "pattern": "Hyperkalemia pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Peaked T waves may occur; severe cases can widen QRS and alter P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG changes can occur in hyperkalemia but a normal ECG does not exclude it; correlate urgently with potassium and context.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-056",
+    "pattern": "Hypokalemia pattern",
+    "level": "Beginner",
+    "case": "Teaching variation 3: T-wave flattening, ST depression and possible U waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Consider potassium depletion when compatible ECG changes occur; confirm with laboratory testing.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-057",
+    "pattern": "Long QT pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: QT interval appears prolonged after rate correction. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Check QT measurement, correction method, medicines, electrolytes and clinical risk with expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-058",
+    "pattern": "Pericarditis pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Widespread concave ST elevation and PR-segment changes may be seen. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Diffuse changes can suggest pericarditis; distinguish from ischemia using clinical features and specialist review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-059",
+    "pattern": "Pulmonary embolism-associated pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 3: Sinus tachycardia is common; other right-heart strain patterns may occur. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG findings are nonspecific and cannot confirm or exclude pulmonary embolism.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-060",
+    "pattern": "Brugada-pattern teaching case",
+    "level": "Advanced",
+    "case": "Teaching variation 3: Characteristic ST-segment morphology in right precordial leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A suspected Brugada pattern needs clinical context, correct lead placement and specialist assessment.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-061",
+    "pattern": "Sinus rhythm",
+    "level": "Beginner",
+    "case": "Teaching variation 4: P wave before every QRS, regular rhythm, consistent PR interval. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Sinus rhythm is supported when each sinus P wave precedes a QRS with a consistent relationship.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-062",
+    "pattern": "Atrial fibrillation",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Irregularly irregular R-R intervals and no consistent discrete P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Atrial fibrillation is suggested by an irregularly irregular ventricular response and absent organized P waves.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-063",
+    "pattern": "Atrial flutter",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Organized atrial activity with repetitive flutter waves; ventricular conduction may vary. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Look for organized flutter activity and assess the atrioventricular conduction ratio.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-064",
+    "pattern": "Supraventricular tachycardia",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Regular narrow-complex tachycardia; P waves may be hidden. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess stability first; a regular narrow-complex tachycardia has a differential that includes AVNRT and AVRT.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-065",
+    "pattern": "Ventricular tachycardia",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Broad-complex tachycardia, often regular. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A broad-complex tachycardia should be treated as potentially ventricular in an appropriate clinical context until expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-066",
+    "pattern": "Ventricular fibrillation",
+    "level": "Beginner",
+    "case": "Teaching variation 4: Chaotic waveform without organized QRS complexes. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "This is a cardiac-arrest rhythm requiring immediate emergency response according to local resuscitation protocol.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-067",
+    "pattern": "First-degree AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: PR interval prolonged but every P wave conducts. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "First-degree AV block means PR prolongation with 1:1 AV conduction.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-068",
+    "pattern": "Mobitz I AV block",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Progressive PR prolongation before a non-conducted P wave. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Wenckebach pattern is progressive PR lengthening followed by a dropped QRS.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-069",
+    "pattern": "Mobitz II AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Intermittent non-conducted P waves without progressive PR lengthening. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Mobitz II is suggested by dropped QRS complexes without preceding progressive PR prolongation.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-070",
+    "pattern": "Complete heart block",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Atrial and ventricular rhythms are independent. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "AV dissociation with no consistent PR relationship supports complete AV block.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-071",
+    "pattern": "Right bundle branch block",
+    "level": "Beginner",
+    "case": "Teaching variation 4: Broad QRS with right-precordial terminal conduction pattern. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess QRS duration and morphology in V1 and lateral leads; compare with prior ECG.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-072",
+    "pattern": "Left bundle branch block",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Broad QRS with characteristic lateral-lead morphology. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "LBBB changes ventricular depolarization and complicates ischemia interpretation; use clinical context and expert pathways.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-073",
+    "pattern": "ST elevation pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 4: ST-segment elevation in anatomically related leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Confirm lead distribution, symptoms, reciprocal changes and urgent local STEMI pathway criteria.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-074",
+    "pattern": "ST depression pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Horizontal or downsloping ST depression in relevant leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ST depression can reflect ischemia or other causes; interpret with symptoms, serial ECGs and biomarkers.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-075",
+    "pattern": "Hyperkalemia pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Peaked T waves may occur; severe cases can widen QRS and alter P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG changes can occur in hyperkalemia but a normal ECG does not exclude it; correlate urgently with potassium and context.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-076",
+    "pattern": "Hypokalemia pattern",
+    "level": "Beginner",
+    "case": "Teaching variation 4: T-wave flattening, ST depression and possible U waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Consider potassium depletion when compatible ECG changes occur; confirm with laboratory testing.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-077",
+    "pattern": "Long QT pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: QT interval appears prolonged after rate correction. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Check QT measurement, correction method, medicines, electrolytes and clinical risk with expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-078",
+    "pattern": "Pericarditis pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Widespread concave ST elevation and PR-segment changes may be seen. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Diffuse changes can suggest pericarditis; distinguish from ischemia using clinical features and specialist review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-079",
+    "pattern": "Pulmonary embolism-associated pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 4: Sinus tachycardia is common; other right-heart strain patterns may occur. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG findings are nonspecific and cannot confirm or exclude pulmonary embolism.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-080",
+    "pattern": "Brugada-pattern teaching case",
+    "level": "Advanced",
+    "case": "Teaching variation 4: Characteristic ST-segment morphology in right precordial leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A suspected Brugada pattern needs clinical context, correct lead placement and specialist assessment.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-081",
+    "pattern": "Sinus rhythm",
+    "level": "Beginner",
+    "case": "Teaching variation 5: P wave before every QRS, regular rhythm, consistent PR interval. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Sinus rhythm is supported when each sinus P wave precedes a QRS with a consistent relationship.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-082",
+    "pattern": "Atrial fibrillation",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Irregularly irregular R-R intervals and no consistent discrete P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Atrial fibrillation is suggested by an irregularly irregular ventricular response and absent organized P waves.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-083",
+    "pattern": "Atrial flutter",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Organized atrial activity with repetitive flutter waves; ventricular conduction may vary. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Look for organized flutter activity and assess the atrioventricular conduction ratio.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-084",
+    "pattern": "Supraventricular tachycardia",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Regular narrow-complex tachycardia; P waves may be hidden. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess stability first; a regular narrow-complex tachycardia has a differential that includes AVNRT and AVRT.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-085",
+    "pattern": "Ventricular tachycardia",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Broad-complex tachycardia, often regular. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A broad-complex tachycardia should be treated as potentially ventricular in an appropriate clinical context until expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-086",
+    "pattern": "Ventricular fibrillation",
+    "level": "Beginner",
+    "case": "Teaching variation 5: Chaotic waveform without organized QRS complexes. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "This is a cardiac-arrest rhythm requiring immediate emergency response according to local resuscitation protocol.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-087",
+    "pattern": "First-degree AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: PR interval prolonged but every P wave conducts. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "First-degree AV block means PR prolongation with 1:1 AV conduction.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-088",
+    "pattern": "Mobitz I AV block",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Progressive PR prolongation before a non-conducted P wave. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Wenckebach pattern is progressive PR lengthening followed by a dropped QRS.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-089",
+    "pattern": "Mobitz II AV block",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Intermittent non-conducted P waves without progressive PR lengthening. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Mobitz II is suggested by dropped QRS complexes without preceding progressive PR prolongation.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-090",
+    "pattern": "Complete heart block",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Atrial and ventricular rhythms are independent. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "AV dissociation with no consistent PR relationship supports complete AV block.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-091",
+    "pattern": "Right bundle branch block",
+    "level": "Beginner",
+    "case": "Teaching variation 5: Broad QRS with right-precordial terminal conduction pattern. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Assess QRS duration and morphology in V1 and lateral leads; compare with prior ECG.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-092",
+    "pattern": "Left bundle branch block",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Broad QRS with characteristic lateral-lead morphology. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "LBBB changes ventricular depolarization and complicates ischemia interpretation; use clinical context and expert pathways.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-093",
+    "pattern": "ST elevation pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 5: ST-segment elevation in anatomically related leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Confirm lead distribution, symptoms, reciprocal changes and urgent local STEMI pathway criteria.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-094",
+    "pattern": "ST depression pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Horizontal or downsloping ST depression in relevant leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ST depression can reflect ischemia or other causes; interpret with symptoms, serial ECGs and biomarkers.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-095",
+    "pattern": "Hyperkalemia pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Peaked T waves may occur; severe cases can widen QRS and alter P waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG changes can occur in hyperkalemia but a normal ECG does not exclude it; correlate urgently with potassium and context.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-096",
+    "pattern": "Hypokalemia pattern",
+    "level": "Beginner",
+    "case": "Teaching variation 5: T-wave flattening, ST depression and possible U waves. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Consider potassium depletion when compatible ECG changes occur; confirm with laboratory testing.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-097",
+    "pattern": "Long QT pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: QT interval appears prolonged after rate correction. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Check QT measurement, correction method, medicines, electrolytes and clinical risk with expert review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-098",
+    "pattern": "Pericarditis pattern",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Widespread concave ST elevation and PR-segment changes may be seen. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "Diffuse changes can suggest pericarditis; distinguish from ischemia using clinical features and specialist review.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-099",
+    "pattern": "Pulmonary embolism-associated pattern",
+    "level": "Intermediate",
+    "case": "Teaching variation 5: Sinus tachycardia is common; other right-heart strain patterns may occur. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "ECG findings are nonspecific and cannot confirm or exclude pulmonary embolism.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  },
+  {
+    "id": "ECG-100",
+    "pattern": "Brugada-pattern teaching case",
+    "level": "Advanced",
+    "case": "Teaching variation 5: Characteristic ST-segment morphology in right precordial leads. Review calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments systematically.",
+    "key": "A suspected Brugada pattern needs clinical context, correct lead placement and specialist assessment.",
+    "limitation": "Text-based schematic teaching description only. No real ECG tracing; not for diagnosis or treatment."
+  }
+]

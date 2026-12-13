@@ -1,0 +1,127 @@
+[
+  {
+    "id": "MS-001",
+    "title": "Stable angina assessment",
+    "age": 46,
+    "sex": "male",
+    "specialty": "Cardiology",
+    "chiefComplaint": "chest pain",
+    "patientOpening": "Doctor, I've been experiencing chest pain. Could you help me?",
+    "historySeed": "This is a fictional initial symptom assessment scenario. Elicit onset, location, character, severity, associated symptoms, past history, medication and allergies.",
+    "exam": "Illustrative examination context for Stable angina assessment; verify findings against the case brief before interpretation.",
+    "investigation": "Teaching placeholder only — not a diagnostic image. Upload validated teaching images before clinical teaching use.",
+    "learningObjectives": [
+      "History taking",
+      "Red-flag screening",
+      "Focused examination",
+      "Differential diagnosis",
+      "Patient communication"
+    ],
+    "redFlags": [
+      "Assess vital signs and clinical stability",
+      "Screen for time-critical warning features",
+      "Escalate urgent findings to a qualified supervisor"
+    ],
+    "disclaimer": "Fictional educational case. Not for real-patient diagnosis or treatment."
+  },
+  {
+    "id": "MS-002",
+    "title": "Acute coronary syndrome",
+    "age": 62,
+    "sex": "female",
+    "specialty": "Cardiology",
+    "chiefComplaint": "chest pain",
+    "patientOpening": "Doctor, I've been experiencing chest pain. Could you help me?",
+    "historySeed": "This is a fictional progression and red flags scenario. Elicit onset, location, character, severity, associated symptoms, past history, medication and allergies.",
+    "exam": "Illustrative examination context for Acute coronary syndrome; verify findings against the case brief before interpretation.",
+    "investigation": "Teaching placeholder only — not a diagnostic image. Upload validated teaching images before clinical teaching use.",
+    "learningObjectives": [
+      "History taking",
+      "Red-flag screening",
+      "Focused examination",
+      "Differential diagnosis",
+      "Patient communication"
+    ],
+    "redFlags": [
+      "Assess vital signs and clinical stability",
+      "Screen for time-critical warning features",
+      "Escalate urgent findings to a qualified supervisor"
+    ],
+    "disclaimer": "Fictional educational case. Not for real-patient diagnosis or treatment."
+  },
+  {
+    "id": "MS-003",
+    "title": "Atrial fibrillation",
+    "age": 58,
+    "sex": "male",
+    "specialty": "Cardiology",
+    "chiefComplaint": "chest pain",
+    "patientOpening": "Doctor, I've been experiencing chest pain. Could you help me?",
+    "historySeed": "This is a fictional chronic disease and medication history scenario. Elicit onset, location, character, severity, associated symptoms, past history, medication and allergies.",
+    "exam": "Illustrative examination context for Atrial fibrillation; verify findings against the case brief before interpretation.",
+    "investigation": "Teaching placeholder only — not a diagnostic image. Upload validated teaching images before clinical teaching use.",
+    "learningObjectives": [
+      "History taking",
+      "Red-flag screening",
+      "Focused examination",
+      "Differential diagnosis",
+      "Patient communication"
+    ],
+    "redFlags": [
+      "Assess vital signs and clinical stability",
+      "Screen for time-critical warning features",
+      "Escalate urgent findings to a qualified supervisor"
+    ],
+    "disclaimer": "Fictional educational case. Not for real-patient diagnosis or treatment."
+  },
+  {
+    "id": "MS-004",
+    "title": "Heart failure exacerbation",
+    "age": 51,
+    "sex": "female",
+    "specialty": "Cardiology",
+    "chiefComplaint": "chest pain",
+    "patientOpening": "Doctor, I've been experiencing chest pain. Could you help me?",
+    "historySeed": "This is a fictional follow-up after treatment scenario. Elicit onset, location, character, severity, associated symptoms, past history, medication and allergies.",
+    "exam": "Illustrative examination context for Heart failure exacerbation; verify findings against the case brief before interpretation.",
+    "investigation": "Teaching placeholder only — not a diagnostic image. Upload validated teaching images before clinical teaching use.",
+    "learningObjectives": [
+      "History taking",
+      "Red-flag screening",
+      "Focused examination",
+      "Differential diagnosis",
+      "Patient communication"
+    ],
+    "redFlags": [
+      "Assess vital signs and clinical stability",
+      "Screen for time-critical warning features",
+      "Escalate urgent findings to a qualified supervisor"
+    ],
+    "disclaimer": "Fictional educational case. Not for real-patient diagnosis or treatment."
+  },
+  {
+    "id": "MS-005",
+    "title": "Hypertension follow-up",
+    "age": 70,
+    "sex": "male",
+    "specialty": "Cardiology",
+    "chiefComplaint": "chest pain",
+    "patientOpening": "Doctor, I've been experiencing chest pain. Could you help me?",
+    "historySeed": "This is a fictional multimorbidity and complex history scenario. Elicit onset, location, character, severity, associated symptoms, past history, medication and allergies.",
+    "exam": "Illustrative examination context for Hypertension follow-up; verify findings against the case brief before interpretation.",
+    "investigation": "Teaching placeholder only — not a diagnostic image. Upload validated teaching images before clinical teaching use.",
+    "learningObjectives": [
+      "History taking",
+      "Red-flag screening",
+      "Focused examination",
+      "Differential diagnosis",
+      "Patient communication"
+    ],
+    "redFlags": [
+      "Assess vital signs and clinical stability",
+      "Screen for time-critical warning features",
+      "Escalate urgent findings to a qualified supervisor"
+    ],
+    "disclaimer": "Fictional educational case. Not for real-patient diagnosis or treatment."
+  }
+]

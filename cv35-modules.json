@@ -1,0 +1,104 @@
+[
+  {
+    "id": "CV35-01",
+    "title": "Coronary artery anatomy",
+    "summary": "The left main coronary artery commonly divides into the left anterior descending (LAD) and left circumflex (LCx) arteries. The right coronary artery (RCA) supplies variable territories depending in part on coronary dominance. Anatomical variation is common.",
+    "clinical_link": "Describe the vessel, segment and anatomical variant before inferring a myocardial territory.",
+    "quiz": {
+      "q": "The LAD most commonly courses in which groove?",
+      "options": [
+        "Anterior interventricular groove",
+        "Atrioventricular groove only",
+        "Posterior interventricular groove in every person",
+        "Coronary sinus"
+      ],
+      "answer": 0,
+      "why": "The LAD runs in the anterior interventricular groove."
+    }
+  },
+  {
+    "id": "CV35-02",
+    "title": "Coronary territories & myocardial regions",
+    "summary": "Common teaching associations: LAD with anterior wall, anterior septum and apex; LCx with lateral wall; RCA with right ventricular and, in right-dominant circulation, often inferior wall and posterior descending artery territory. These are patterns, not absolute rules.",
+    "clinical_link": "Territory assignment must consider coronary dominance, branch anatomy, ECG lead distribution and imaging context. Avoid treating a single lead or schematic as definitive.",
+    "quiz": {
+      "q": "Which artery is commonly associated with the anterior wall and anterior septum?",
+      "options": [
+        "LAD",
+        "LCx",
+        "Coronary sinus",
+        "Pulmonary artery"
+      ],
+      "answer": 0,
+      "why": "The LAD commonly supplies anterior LV, anterior septum and often the apex."
+    }
+  },
+  {
+    "id": "CV35-03",
+    "title": "ECG-to-territory correlation",
+    "summary": "In teaching, anterior/septal lead patterns are often correlated with LAD territory; lateral patterns with LCx or diagonal branches; inferior patterns with RCA or LCx depending on dominance. ECG interpretation requires the full tracing, lead placement, serial change and clinical context.",
+    "clinical_link": "The ECG bank in this project contains text-based schematic descriptions, not real tracings. Use it to practise systematic description only; it cannot validate a patient's culprit vessel.",
+    "quiz": {
+      "q": "Why should an inferior ECG pattern not automatically be assigned to the RCA?",
+      "options": [
+        "Coronary dominance and anatomy vary; LCx may supply inferior territory",
+        "The RCA never supplies the inferior wall",
+        "ECG leads do not record electrical activity",
+        "All inferior patterns are artifacts"
+      ],
+      "answer": 0,
+      "why": "The posterior descending artery origin and inferior supply vary with coronary dominance."
+    }
+  },
+  {
+    "id": "CV35-04",
+    "title": "Echocardiography correlation",
+    "summary": "Regional wall-motion assessment describes segmental myocardial motion and thickening. A regional abnormality may support a clinical hypothesis but is not specific by itself and must be interpreted with image quality, timing, loading conditions and the broader clinical picture.",
+    "clinical_link": "The echo bank is a set of illustrative text stations without actual clips or validated measurements. Do not infer a real patient's wall-motion findings from these prompts.",
+    "quiz": {
+      "q": "What is an important limitation of a regional wall-motion finding?",
+      "options": [
+        "It is not specific in isolation and needs clinical context",
+        "It always identifies one exact coronary lesion",
+        "It replaces ECG and clinical assessment",
+        "It proves a diagnosis without image review"
+      ],
+      "answer": 0,
+      "why": "Wall-motion findings must be interpreted with image quality and clinical context."
+    }
+  },
+  {
+    "id": "CV35-05",
+    "title": "Coronary angiography: structured description",
+    "summary": "A structured educational description can include coronary dominance, vessel, segment, lesion location, visual appearance, image projection and technical limitations. Anatomical stenosis severity does not always equal physiological significance.",
+    "clinical_link": "Do not infer a PCI or CABG decision from an isolated text vignette. Decisions require clinical, anatomical, physiological and patient-preference context.",
+    "quiz": {
+      "q": "Which item belongs in a structured angiography description?",
+      "options": [
+        "Vessel, segment, projection and limitations",
+        "Only a guessed treatment decision",
+        "An assumed ejection fraction",
+        "A fabricated pressure measurement"
+      ],
+      "answer": 0,
+      "why": "A reproducible description reports anatomy and technical context without inventing measurements."
+    }
+  },
+  {
+    "id": "CV35-06",
+    "title": "CABG versus PCI: Heart Team discussion",
+    "summary": "PCI and CABG are different revascularization strategies. Educational comparison should consider coronary anatomy and complexity, clinical presentation, ventricular function, comorbidities, procedural risk, expected durability, patient goals and local expertise. No single factor decides every case.",
+    "clinical_link": "This is a discussion framework, not a treatment recommendation or decision algorithm. Patient-specific decisions belong to a multidisciplinary Heart Team and the patient.",
+    "quiz": {
+      "q": "A sound revascularization discussion should include:",
+      "options": [
+        "Anatomy, clinical context, risks, alternatives and patient goals",
+        "Only the patient's age",
+        "Only one angiographic image",
+        "A universal rule that one procedure is always best"
+      ],
+      "answer": 0,
+      "why": "Revascularization choices require integrated multidisciplinary and patient-centred assessment."
+    }
+  }
+]

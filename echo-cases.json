@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ECHO-01",
+    "topic": "LVEF",
+    "scenario": "Illustrative echo station: Left ventricular ejection fraction.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "A measure of the proportion of end-diastolic LV volume ejected per beat.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-02",
+    "topic": "TAPSE",
+    "scenario": "Illustrative echo station: Tricuspid annular plane systolic excursion.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "An echocardiographic measure of longitudinal right ventricular systolic function.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-03",
+    "topic": "Pericardial effusion",
+    "scenario": "Illustrative echo station: Fluid between the visceral and parietal pericardium.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess size, distribution and signs of hemodynamic compromise.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-04",
+    "topic": "Aortic stenosis",
+    "scenario": "Illustrative echo station: Restricted aortic valve opening.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess valve morphology, peak velocity, mean gradient and valve area in context.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-05",
+    "topic": "Mitral regurgitation",
+    "scenario": "Illustrative echo station: Systolic backflow from LV to LA.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess mechanism, severity using an integrated approach and chamber consequences.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-06",
+    "topic": "IVC assessment",
+    "scenario": "Illustrative echo station: Inferior vena cava size and respiratory variation.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Can contribute to estimating right atrial pressure but has important limitations.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-07",
+    "topic": "Regional wall motion",
+    "scenario": "Illustrative echo station: Segmental differences in myocardial contraction.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "May support ischemia or prior infarction but must be interpreted with image quality and context.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-08",
+    "topic": "Pericardial tamponade",
+    "scenario": "Illustrative echo station: Hemodynamic compromise from pericardial pressure.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Echo signs include chamber collapse and respiratory flow variation; integrate clinically.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-09",
+    "topic": "Diastolic function",
+    "scenario": "Illustrative echo station: LV relaxation and filling properties.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Use a multiparametric assessment rather than one isolated measurement.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-10",
+    "topic": "RV assessment",
+    "scenario": "Illustrative echo station: Right ventricular size and function.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Evaluate multiple views and measures; no single parameter is sufficient.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-11",
+    "topic": "LVEF",
+    "scenario": "Illustrative echo station: Left ventricular ejection fraction.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "A measure of the proportion of end-diastolic LV volume ejected per beat.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-12",
+    "topic": "TAPSE",
+    "scenario": "Illustrative echo station: Tricuspid annular plane systolic excursion.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "An echocardiographic measure of longitudinal right ventricular systolic function.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-13",
+    "topic": "Pericardial effusion",
+    "scenario": "Illustrative echo station: Fluid between the visceral and parietal pericardium.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess size, distribution and signs of hemodynamic compromise.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-14",
+    "topic": "Aortic stenosis",
+    "scenario": "Illustrative echo station: Restricted aortic valve opening.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess valve morphology, peak velocity, mean gradient and valve area in context.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-15",
+    "topic": "Mitral regurgitation",
+    "scenario": "Illustrative echo station: Systolic backflow from LV to LA.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Assess mechanism, severity using an integrated approach and chamber consequences.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-16",
+    "topic": "IVC assessment",
+    "scenario": "Illustrative echo station: Inferior vena cava size and respiratory variation.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Can contribute to estimating right atrial pressure but has important limitations.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-17",
+    "topic": "Regional wall motion",
+    "scenario": "Illustrative echo station: Segmental differences in myocardial contraction.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "May support ischemia or prior infarction but must be interpreted with image quality and context.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-18",
+    "topic": "Pericardial tamponade",
+    "scenario": "Illustrative echo station: Hemodynamic compromise from pericardial pressure.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Echo signs include chamber collapse and respiratory flow variation; integrate clinically.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-19",
+    "topic": "Diastolic function",
+    "scenario": "Illustrative echo station: LV relaxation and filling properties.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Use a multiparametric assessment rather than one isolated measurement.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  },
+  {
+    "id": "ECHO-20",
+    "topic": "RV assessment",
+    "scenario": "Illustrative echo station: Right ventricular size and function.",
+    "task": "State the measurement or finding, its limitations, and what additional views/data you would request.",
+    "teaching_point": "Evaluate multiple views and measures; no single parameter is sufficient.",
+    "limitation": "Fictional educational station; no actual echocardiographic clip or validated measurements."
+  }
+]

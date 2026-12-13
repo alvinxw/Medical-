@@ -1,0 +1,232 @@
+[
+  {
+    "id": "CV33-01",
+    "title": "Cardiovascular anatomy",
+    "level": "Foundation",
+    "objectives": [
+      "Trace blood flow through the four chambers and great vessels.",
+      "Relate coronary territories to myocardial regions at a conceptual level.",
+      "Identify the major components of the cardiac conduction system."
+    ],
+    "content": "The right heart receives systemic venous blood and pumps it through the pulmonary circulation. The left heart receives oxygenated pulmonary venous blood and pumps it to the systemic circulation. The coronary arteries supply the myocardium; venous drainage is primarily through the coronary sinus. The conduction pathway includes the sinoatrial node, atrioventricular node, His bundle, bundle branches and Purkinje network.",
+    "reasoning": "When describing a cardiac problem, connect the affected structure to its function: pump, valve, coronary supply, conduction, pericardium or great vessel.",
+    "quiz": {
+      "q": "Which chamber pumps blood into the pulmonary artery?",
+      "options": [
+        "Right ventricle",
+        "Left ventricle",
+        "Right atrium",
+        "Left atrium"
+      ],
+      "answer": 0,
+      "why": "The right ventricle ejects blood through the pulmonary valve into the pulmonary artery."
+    }
+  },
+  {
+    "id": "CV33-02",
+    "title": "Cardiac physiology & hemodynamics",
+    "level": "Foundation",
+    "objectives": [
+      "Explain preload, afterload and contractility.",
+      "Describe cardiac output as heart rate multiplied by stroke volume.",
+      "Relate pressure, flow and resistance conceptually."
+    ],
+    "content": "Cardiac output (CO) is heart rate (HR) multiplied by stroke volume (SV). Stroke volume is influenced by preload, afterload and contractility. These concepts are useful models, but real physiology is dynamic and depends on rhythm, ventricular interaction, vascular tone and loading conditions.",
+    "reasoning": "For a hemodynamic question, first identify the variable being discussed, then ask which determinants could change it. Avoid inferring a patient's hemodynamic state from one isolated value.",
+    "quiz": {
+      "q": "Which relationship defines cardiac output?",
+      "options": [
+        "Heart rate × stroke volume",
+        "Blood pressure × oxygen saturation",
+        "Preload × afterload",
+        "Respiratory rate × tidal volume"
+      ],
+      "answer": 0,
+      "why": "Cardiac output is conventionally calculated as heart rate multiplied by stroke volume."
+    }
+  },
+  {
+    "id": "CV33-03",
+    "title": "Coronary artery disease & ischemia",
+    "level": "Core",
+    "objectives": [
+      "Explain myocardial oxygen supply-demand mismatch.",
+      "Recognize that chest pain assessment requires clinical context and risk assessment.",
+      "Describe the educational role of ECG, biomarkers and coronary imaging."
+    ],
+    "content": "Myocardial ischemia occurs when oxygen supply is insufficient for myocardial demand. Atherosclerotic coronary disease is a common mechanism, but symptoms and ECG findings are not individually definitive. Assessment integrates history, examination, serial ECG where indicated, cardiac biomarkers and risk context.",
+    "reasoning": "Do not equate chest discomfort with coronary disease automatically, and do not use a single normal test to exclude all serious causes. Distinguish a teaching vignette from a real-time emergency assessment.",
+    "quiz": {
+      "q": "What is the central mechanism of myocardial ischemia?",
+      "options": [
+        "Mismatch between myocardial oxygen supply and demand",
+        "Excess oxygen delivery",
+        "Isolated increase in lung compliance",
+        "Reduced renal filtration only"
+      ],
+      "answer": 0,
+      "why": "Ischemia reflects inadequate oxygen supply relative to myocardial demand."
+    }
+  },
+  {
+    "id": "CV33-04",
+    "title": "Heart failure",
+    "level": "Core",
+    "objectives": [
+      "Differentiate symptoms, signs and objective evidence of heart failure.",
+      "Explain reduced and preserved ejection fraction as phenotypes.",
+      "Describe the role of echocardiography and natriuretic peptides in context."
+    ],
+    "content": "Heart failure is a clinical syndrome caused by structural or functional cardiac abnormality, producing symptoms and signs such as breathlessness, fatigue and fluid retention. Ejection fraction is one important phenotype descriptor, not a complete measure of cardiac function. Diagnosis integrates clinical assessment and investigations.",
+    "reasoning": "Separate congestion, perfusion and underlying cause. Interpret ejection fraction alongside chamber structure, valves, right ventricular function and clinical status.",
+    "quiz": {
+      "q": "Ejection fraction primarily describes:",
+      "options": [
+        "The proportion of end-diastolic ventricular volume ejected per beat",
+        "The heart rate at rest",
+        "The pressure in the pulmonary artery directly",
+        "The amount of blood in the atrium"
+      ],
+      "answer": 0,
+      "why": "Ejection fraction is stroke volume divided by end-diastolic volume, expressed as a percentage."
+    }
+  },
+  {
+    "id": "CV33-05",
+    "title": "Valvular heart disease",
+    "level": "Core",
+    "objectives": [
+      "Distinguish stenosis from regurgitation.",
+      "Connect valve lesions to pressure or volume loading.",
+      "List core echo descriptors used in integrated assessment."
+    ],
+    "content": "Stenosis restricts forward flow through a valve; regurgitation permits backward flow. Echocardiographic assessment considers valve anatomy, severity measures, chamber response, ventricular function and hemodynamic context. A single measurement should not be interpreted in isolation.",
+    "reasoning": "For each valve lesion, state the valve, lesion type, likely loading consequence, severity evidence and downstream chamber effects. Consider image quality and loading conditions.",
+    "quiz": {
+      "q": "Valve regurgitation means:",
+      "options": [
+        "Backward flow through an incompletely closing valve",
+        "Restricted opening of a valve",
+        "Complete absence of a valve",
+        "Normal forward flow only"
+      ],
+      "answer": 0,
+      "why": "Regurgitation is backward flow due to incomplete valve closure."
+    }
+  },
+  {
+    "id": "CV33-06",
+    "title": "Arrhythmia & electrophysiology",
+    "level": "Core",
+    "objectives": [
+      "Use a systematic ECG description: rate, rhythm, axis, intervals, QRS and ST-T.",
+      "Differentiate narrow- and broad-complex rhythms conceptually.",
+      "Recognize that hemodynamic stability is a priority in clinical assessment."
+    ],
+    "content": "Arrhythmias arise from abnormal impulse formation or conduction. ECG interpretation should be systematic and include calibration, rate, rhythm, axis, intervals, QRS morphology and ST-T segments. A broad-complex tachycardia can be dangerous and requires urgent expert assessment in real clinical settings.",
+    "reasoning": "Describe what is visible before naming a rhythm. Consider artifact, baseline ECG, symptoms and stability. Educational pattern recognition does not replace expert ECG review.",
+    "quiz": {
+      "q": "What is a useful first step when interpreting an ECG?",
+      "options": [
+        "Check calibration and rate, then proceed systematically",
+        "Name a diagnosis from one isolated wave",
+        "Ignore rhythm regularity",
+        "Assume all broad complexes are benign"
+      ],
+      "answer": 0,
+      "why": "A systematic approach reduces omissions and premature pattern matching."
+    }
+  },
+  {
+    "id": "CV33-07",
+    "title": "Cardiac catheterization & coronary angiography",
+    "level": "Advanced",
+    "objectives": [
+      "Explain the educational purpose of coronary angiography.",
+      "Describe the difference between anatomical and physiological assessment.",
+      "Identify broad procedural considerations without providing procedural instructions."
+    ],
+    "content": "Coronary angiography visualizes coronary luminal anatomy using contrast under fluoroscopy. It can help characterize coronary stenoses, but anatomical appearance does not always equal physiological significance. Invasive procedures require trained teams, informed consent, radiation and contrast risk assessment, and local protocols.",
+    "reasoning": "When reviewing an angiography teaching case, describe vessel and segment, lesion appearance, image projection limitations and whether additional physiological or clinical context is needed. Do not infer intervention decisions from a text-only vignette.",
+    "quiz": {
+      "q": "Coronary angiography primarily provides information about:",
+      "options": [
+        "Coronary lumen anatomy",
+        "Myocardial histology",
+        "Pulmonary function",
+        "Renal filtration rate"
+      ],
+      "answer": 0,
+      "why": "Angiography depicts the coronary lumen and vessel anatomy."
+    }
+  },
+  {
+    "id": "CV33-08",
+    "title": "Cardiothoracic surgery principles",
+    "level": "Advanced",
+    "objectives": [
+      "Describe broad indications and goals of CABG and valve surgery.",
+      "Recognize the importance of multidisciplinary decision-making.",
+      "Outline high-level perioperative phases."
+    ],
+    "content": "Coronary artery bypass grafting aims to improve myocardial blood supply by routing blood around selected coronary obstructions. Valve surgery aims to repair or replace a diseased valve when clinically appropriate. Decisions depend on anatomy, symptoms, ventricular function, comorbidity, procedural risk, patient preferences and multidisciplinary review.",
+    "reasoning": "Frame surgical discussions around indication, anatomy, expected benefit, alternatives, risk, patient goals and follow-up. This module does not teach operative steps.",
+    "quiz": {
+      "q": "The broad purpose of CABG is to:",
+      "options": [
+        "Create an alternative route for blood flow beyond selected coronary obstructions",
+        "Replace the aortic valve in every patient",
+        "Treat all causes of arrhythmia",
+        "Directly increase lung capacity"
+      ],
+      "answer": 0,
+      "why": "CABG uses graft conduits to bypass selected obstructed coronary segments."
+    }
+  },
+  {
+    "id": "CV33-09",
+    "title": "Postoperative cardiac surgery care",
+    "level": "Advanced",
+    "objectives": [
+      "Identify broad domains of postoperative monitoring.",
+      "Explain why bleeding, rhythm, perfusion, respiratory status and infection are monitored.",
+      "Recognize that management follows local specialist protocols."
+    ],
+    "content": "Postoperative cardiac surgery care involves coordinated monitoring of hemodynamics, bleeding, rhythm, respiratory function, renal function, neurological status, wound condition, pain and rehabilitation. Complications may evolve and require prompt assessment by the treating team. This overview is not a bedside protocol.",
+    "reasoning": "Use a structured handover: procedure and timeline, current status, trends, devices/lines, key risks, investigations, pending actions and escalation plan. Do not apply generic thresholds without local protocol and supervision.",
+    "quiz": {
+      "q": "Which is a broad domain of postoperative cardiac surgery monitoring?",
+      "options": [
+        "Hemodynamics and bleeding",
+        "Hair growth pattern",
+        "Visual acuity only",
+        "Dental occlusion"
+      ],
+      "answer": 0,
+      "why": "Hemodynamics and bleeding are key postoperative monitoring domains."
+    }
+  },
+  {
+    "id": "CV33-10",
+    "title": "Clinical integration & multidisciplinary decision-making",
+    "level": "Advanced",
+    "objectives": [
+      "Integrate symptoms, examination, ECG, imaging and laboratory context.",
+      "Communicate uncertainty and missing information.",
+      "Explain the role of shared decision-making and specialist teams."
+    ],
+    "content": "Cardiovascular decisions require integration of patient goals, clinical presentation, examination, ECG, imaging, laboratory results, comorbidities and available expertise. Multidisciplinary discussion is especially important when anatomy, procedural risk and long-term outcomes must be balanced.",
+    "reasoning": "Summarize the problem, list evidence for and against leading hypotheses, identify missing information, describe uncertainty and state which specialist input is needed.",
+    "quiz": {
+      "q": "A sound clinical synthesis should include:",
+      "options": [
+        "Supporting evidence, contrary evidence, missing data and uncertainty",
+        "Only one favored diagnosis",
+        "An invented test result",
+        "A treatment decision without patient context"
+      ],
+      "answer": 0,
+      "why": "Transparent reasoning acknowledges both evidence and limitations."
+    }
+  }
+]
